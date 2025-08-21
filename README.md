@@ -22,31 +22,21 @@ A full-stack **Restaurant Web Application** where users can browse menu items an
 ---
 
 ## 📂 Project Structure  
-
 restaurant-app/
+│── backend/ # Node.js + Express + MongoDB API
+│ ├── models/ # Mongoose schemas
+│ ├── routes/ # API routes
+│ ├── controllers/ # Business logic
+│ ├── server.js # Server entry point
+│ └── .env.example # Environment variables
 │
-├── 📦 backend/                  # Node.js + Express + MongoDB API
-│   ├── 🗂️ models/               # Mongoose schemas (Menu, User, Order)
-│   ├── 🛠️ controllers/          # Business logic for routes
-│   ├── 🚏 routes/               # API endpoints (menu, orders, auth)
-│   ├── 🧩 middlewares/          # Auth, error handling
-│   ├── ⚙️ server.js             # Express app entry point
-│   ├── 🔑 .env.example          # Example env variables
-│   └── 📄 package.json          # Backend scripts & dependencies
+│── frontend/ # React + Vite app
+│ ├── src/
+│ │ ├── components/ # UI components
+│ │ ├── pages/ # App pages
+│ │ ├── services/ # Axios API calls
+│ │ ├── App.jsx # Main React component
+│ │ └── main.jsx # Entry point
+│ └── vite.config.js
 │
-├── 🎨 frontend/                 # React + Vite client
-│   ├── 🌍 public/               # Static assets
-│   ├── 📂 src/
-│   │   ├── 🎨 assets/           # Images, icons
-│   │   ├── 🧩 components/       # Reusable UI components (Navbar, Footer)
-│   │   ├── 📑 pages/            # Pages (Home, Menu, About, Contact)
-│   │   ├── 🔗 services/         # Axios API calls
-│   │   ├── 📦 context/          # Global state (optional)
-│   │   ├── ⚛️ App.jsx           # Main React component
-│   │   └── 🚀 main.jsx          # Entry point
-│   ├── 📄 index.html
-│   ├── ⚡ vite.config.js
-│   └── 📄 package.json          # Frontend scripts & dependencies
-│
-├── 📝 README.md                 # Project documentation
-└── 🚫 .gitignore
+│── README.md # Documentation
